@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="local.tapfix" android:versionCode="1" android:versionName="1.0">
+  <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="36"/>
+  <application android:label="TapFix (Pixel Launcher)" android:allowBackup="false">
+    <meta-data android:name="xposedmodule" android:value="true"/>
+    <meta-data android:name="xposeddescription" android:value="Lets plain taps in the bottom gesture strip through. The launcher starts its gesture only when the finger moves."/>
+    <meta-data android:name="xposedminversion" android:value="82"/>
+    <meta-data android:name="xposedscope" android:resource="@array/scope"/>
+  </application>
+</manifest>

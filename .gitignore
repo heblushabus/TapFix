@@ -1,0 +1,6 @@
+out/
+*.apk
+*.idsig
+# signing keys never belong in the repo
+*.jks
+*.keystore

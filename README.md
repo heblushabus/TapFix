@@ -46,3 +46,7 @@ If a launcher update changes this code, TapFix does nothing and writes that to t
 ## More
 
 [bug-report.md](bug-report.md) explains the cause in Android's code.
+
+## License
+
+[MIT](LICENSE)
